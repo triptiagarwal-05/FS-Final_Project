@@ -1,0 +1,23 @@
+{
+  "_id": {
+    "$oid": "6912442b478136f35be2aafe"
+  },
+  "name": "StartupXYZ Recruiter",
+  "email": "jobs@startupxyz.com",
+  "password": "$2a$10$8.GLdHCIqVKfXXE5iBWDBOJ3o6Duurlc2lMCcob1gQTt.eaox4OLy",
+  "role": "employer",
+  "phone": "+1234567892",
+  "company": "StartupXYZ",
+  "location": "New York, NY",
+  "skills": [],
+  "isActive": true,
+  "experience": [],
+  "education": [],
+  "createdAt": {
+    "$date": "2025-11-10T19:59:39.359Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-10T19:59:39.359Z"
+  },
+  "__v": 0
+}
